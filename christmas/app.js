@@ -1,6 +1,6 @@
 import EN from "./content/en.js";
 import FR from "./content/fr.js";
-import { firebaseConfig } from "./firebase-config.js";
+import { firebaseConfig } from "../firebase-config.js";
 
 // ---------- settings ----------
 const YEAR = 2026;
