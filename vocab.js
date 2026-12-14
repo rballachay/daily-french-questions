@@ -84,16 +84,18 @@ function home() {
   keyHandler = null;
   if (tab === "board") return board();
   const r = results(), today = new Date().toDateString();
-  const rows = Array.from({ length: dayCount }, (_, i) => {
-    const g = gameOf(i), done = r[i], open = isOpen(i), isToday = dateOf(i).toDateString() === today;
-    const cls = done ? "done" : open ? "" : "locked";
-    const right = done ? `<span class="sc">${done.filter(Boolean).length}/${done.length}</span>` : open ? "▶" : "🔒";
-    return `<button class="dayrow ${cls} ${isToday ? "today" : ""}" data-i="${i}" ${open ? "" : "disabled"}>
-      <span class="ic">${open ? g.ic : "🔒"}</span><span class="tx"><b>Jour ${i + 1} · ${open ? g.name : "?"}</b><small>${fmt(dateOf(i))}</small></span>${right}</button>`;
-  }).reverse().join("");
-  h(`${tabs()}<div class="card"><div class="days">${rows}</div>${PREVIEW ? `<p class="muted">Preview: all days unlocked.</p>` : ""}</div>`);
+  const row = (i) => {
+    const g = gameOf(i), done = r[i], isToday = dateOf(i).toDateString() === today;
+    const right = done ? `<span class="sc">${done.filter(Boolean).length}/${done.length}</span>` : "▶";
+    return `<button class="dayrow ${done ? "done" : ""} ${isToday ? "today" : ""}" data-i="${i}">
+      <span class="ic">${g.ic}</span><span class="tx"><b>Jour ${i + 1} · ${g.name}</b><small>${isToday ? "Aujourd'hui · " : ""}${fmt(dateOf(i))}</small></span>${right}</button>`;
+  };
+  const open = Array.from({ length: dayCount }, (_, i) => i).filter(isOpen).reverse(); // today first
+  const locked = dayCount - open.length;
+  const nextUp = locked ? `<p class="muted center">🔒 ${locked} jour${locked > 1 ? "s" : ""} à venir · prochain : ${fmt(dateOf(open.length))}</p>` : "";
+  h(`${tabs()}<div class="card"><div class="days">${open.map(row).join("") || `<p class="muted">Le jour 1 commence le ${fmt(dateOf(0))}.</p>`}</div>${nextUp}${PREVIEW ? `<p class="muted">Preview: all days unlocked.</p>` : ""}</div>`);
   bindTabs();
-  app.querySelectorAll(".dayrow:not(.locked)").forEach((b) => (b.onclick = () => {
+  app.querySelectorAll(".dayrow").forEach((b) => (b.onclick = () => {
     const i = +b.dataset.i; results()[i] ? summary(i, results()[i]) : intro(i);
   }));
 }
@@ -110,6 +112,7 @@ function intro(i) {
 function play(i) {
   const words = wordsOf(i), g = gameOf(i), got = [];
   const next = (k) => {
+    keyHandler = null;
     if (k >= words.length) { saveResult(i, got); pushScore(i, got.filter(Boolean).length); return summary(i, got); }
     const pips = words.map((_, j) => `<span class="${j < k ? (got[j] ? "ok" : "bad") : j === k ? "cur" : ""}"></span>`).join("");
     const shell = (inner) => `<div class="card"><div class="top"><div class="pips">${pips}</div><span class="muted">${g.ic} ${k + 1}/${words.length}</span></div>
