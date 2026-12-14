@@ -2,7 +2,7 @@
 //   fr: French word or expression (articles like "le"/"la"/"l'" are optional when typing)
 //   en: English meaning (shown as the clue)
 
-export const START_DATE = "2026-12-14";
+export const START_DATE = "2026-12-13";
 
 export default [
   // Day 1
