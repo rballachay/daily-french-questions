@@ -1,4 +1,4 @@
-// YOUR WORD LIST: 5 words = 1 day. Day 1 = START_DATE, then one new day every day.
+// YOUR WORD LIST: 10 words = 1 day. Day 1 = START_DATE, then one new day every day.
 //   fr: French word or expression (articles like "le"/"la"/"l'" are optional when typing)
 //   en: English meaning (shown as the clue)
 
@@ -11,337 +11,309 @@ export default [
   { fr: "gouvernail", en: "rudder" },
   { fr: "nappe", en: "tablecloth" },
   { fr: "pilleurs", en: "looters, pillagers" },
-  // Day 2
   { fr: "mouture", en: "version, draft" },
   { fr: "scander", en: "to chant" },
   { fr: "entonnoir", en: "funnel" },
   { fr: "maille", en: "mesh, stitch" },
   { fr: "faucher", en: "to mow down; (slang) to swipe" },
-  // Day 3
+  // Day 2
   { fr: "écueils", en: "pitfalls" },
   { fr: "se désister", en: "to withdraw, drop out" },
   { fr: "débrider", en: "to unleash, unlock" },
   { fr: "pitreries", en: "tomfoolery" },
   { fr: "engouement", en: "enthusiasm, craze" },
-  // Day 4
   { fr: "manchots", en: "penguins" },
   { fr: "arrimer", en: "to tie down, secure" },
   { fr: "éboulement", en: "landslide, rockfall" },
   { fr: "piton", en: "button, buzzer (Québec)" },
   { fr: "socle", en: "base, foundation" },
-  // Day 5
+  // Day 3
   { fr: "sève d'érable", en: "maple sap" },
   { fr: "renne", en: "reindeer" },
   { fr: "ruches", en: "beehives" },
   { fr: "filière", en: "sector, channel, network" },
   { fr: "entraver", en: "to hinder, block" },
-  // Day 6
   { fr: "pierre saillante", en: "protruding rock" },
   { fr: "rauque", en: "hoarse" },
   { fr: "carrelage", en: "tiling" },
   { fr: "vouer", en: "to devote" },
   { fr: "plaidoyer", en: "plea, advocacy" },
-  // Day 7
+  // Day 4
   { fr: "étoffer", en: "to flesh out, expand" },
   { fr: "à l'instar de", en: "like, following the example of" },
   { fr: "échéances", en: "deadlines" },
   { fr: "auvent", en: "awning" },
   { fr: "littoral", en: "coastline; coastal" },
-  // Day 8
   { fr: "ravitailler", en: "to refuel, resupply" },
   { fr: "pilotis", en: "stilts" },
   { fr: "s'affaisser", en: "to sag, sink" },
   { fr: "en amont", en: "upstream" },
   { fr: "vannes", en: "valves, sluice gates" },
-  // Day 9
+  // Day 5
   { fr: "intenter", en: "to bring (a lawsuit)" },
   { fr: "assainir", en: "to clean up, sanitize" },
   { fr: "décombres", en: "rubble" },
   { fr: "promulguer", en: "to enact" },
   { fr: "croûte", en: "crust, scab" },
-  // Day 10
   { fr: "brider", en: "to restrain, curb" },
   { fr: "palourde", en: "clam" },
   { fr: "vaillant", en: "valiant" },
   { fr: "nageoire", en: "fin" },
   { fr: "mallette", en: "briefcase" },
-  // Day 11
+  // Day 6
   { fr: "déchaîner", en: "to unleash" },
   { fr: "torchon", en: "dish towel, rag" },
   { fr: "manuel", en: "textbook, manual" },
   { fr: "se faire garrocher", en: "to get pelted (Québec)" },
   { fr: "frimer", en: "to show off" },
-  // Day 12
   { fr: "se profiler", en: "to take shape, loom" },
   { fr: "ronronnement", en: "purring" },
   { fr: "peaufiner", en: "to refine, polish" },
   { fr: "bourbier", en: "quagmire" },
   { fr: "poreux", en: "porous" },
-  // Day 13
+  // Day 7
   { fr: "lessive", en: "laundry, detergent" },
   { fr: "forage", en: "drilling" },
   { fr: "brevet", en: "patent" },
   { fr: "sillonner", en: "to criss-cross" },
   { fr: "lopin", en: "plot of land" },
-  // Day 14
   { fr: "se pencher sur", en: "to look into, examine" },
   { fr: "vivats", en: "cheers" },
   { fr: "cribler", en: "to riddle, bombard" },
   { fr: "essieu", en: "axle" },
   { fr: "cliquetis", en: "clinking, clatter" },
-  // Day 15
+  // Day 8
   { fr: "actifs", en: "assets" },
   { fr: "cellules souches", en: "stem cells" },
   { fr: "nourrisson", en: "infant" },
   { fr: "bémol", en: "drawback" },
   { fr: "brins", en: "strands" },
-  // Day 16
   { fr: "atteler", en: "to hitch (up)" },
   { fr: "vriller", en: "to twist, spin" },
   { fr: "prouesse", en: "feat" },
   { fr: "troquer", en: "to swap, trade" },
   { fr: "courbure", en: "curvature" },
-  // Day 17
+  // Day 9
   { fr: "fougère", en: "fern" },
   { fr: "six mois durant", en: "for six long months" },
   { fr: "vautour", en: "vulture" },
   { fr: "en avoir le cœur net", en: "to know for sure" },
   { fr: "mimétisme", en: "mimicry" },
-  // Day 18
   { fr: "périple", en: "journey, trek" },
   { fr: "rebrousser chemin", en: "to turn back" },
   { fr: "mise en berne", en: "lowering (a flag) to half-mast" },
   { fr: "bidon", en: "can, jug; (slang) fake" },
   { fr: "gouffre", en: "abyss, chasm" },
-  // Day 19
+  // Day 10
   { fr: "carence", en: "deficiency" },
   { fr: "progéniture", en: "offspring" },
   { fr: "assouvir", en: "to satisfy, quench" },
   { fr: "miroiter", en: "to shimmer" },
   { fr: "traîner des pieds", en: "to drag one's feet" },
-  // Day 20
   { fr: "surcroît", en: "extra, excess" },
   { fr: "ratisser", en: "to rake; to comb (an area)" },
   { fr: "ballotter", en: "to toss about" },
   { fr: "boussole", en: "compass" },
   { fr: "rejaillir", en: "to splash back, rebound" },
-  // Day 21
+  // Day 11
   { fr: "déroutant", en: "disconcerting" },
   { fr: "énième", en: "umpteenth, nth" },
   { fr: "loufoque", en: "wacky" },
   { fr: "bomber le torse", en: "to puff out one's chest" },
   { fr: "chaussée", en: "roadway, pavement" },
-  // Day 22
   { fr: "prendre à bras-le-corps", en: "to tackle head-on" },
   { fr: "briguer", en: "to seek, vie for" },
   { fr: "relevant de", en: "pertaining to, under" },
   { fr: "face-à-face", en: "face-off" },
   { fr: "à huis clos", en: "behind closed doors" },
-  // Day 23
+  // Day 12
   { fr: "crade", en: "filthy" },
   { fr: "astuce", en: "trick, tip" },
   { fr: "civière", en: "stretcher" },
   { fr: "flairer", en: "to sniff out" },
   { fr: "s'esclaffer", en: "to burst out laughing" },
-  // Day 24
   { fr: "rebut", en: "reject, scrap" },
   { fr: "métisser", en: "to cross-breed, mix" },
   { fr: "vaciller", en: "to sway, waver" },
   { fr: "tare", en: "flaw, defect" },
   { fr: "pressenti", en: "expected, tipped (for a role)" },
-  // Day 25
+  // Day 13
   { fr: "vétuste", en: "dilapidated, outdated" },
   { fr: "fausser", en: "to distort, skew" },
   { fr: "gradins", en: "bleachers" },
   { fr: "en outre", en: "furthermore" },
   { fr: "sournois", en: "sneaky" },
-  // Day 26
   { fr: "madriers", en: "planks, beams" },
   { fr: "hérisser", en: "to bristle" },
   { fr: "délaisser", en: "to neglect, abandon" },
   { fr: "s'affranchir", en: "to break free" },
   { fr: "baragouiner", en: "to speak (a language) badly" },
-  // Day 27
+  // Day 14
   { fr: "farfelu", en: "whimsical, wacky" },
   { fr: "miner", en: "to undermine" },
   { fr: "rayonnement", en: "reach, influence" },
   { fr: "entorse", en: "sprain" },
   { fr: "s'enliser", en: "to get bogged down" },
-  // Day 28
   { fr: "venir à point", en: "to come at the right time" },
   { fr: "s'accroupir", en: "to crouch" },
   { fr: "dérougir", en: "to let up (Québec)" },
   { fr: "repartie", en: "quick wit, comeback" },
   { fr: "confrères", en: "colleagues" },
-  // Day 29
+  // Day 15
   { fr: "bousiller", en: "to wreck" },
   { fr: "tournoyer", en: "to swirl" },
   { fr: "cotée à", en: "listed on (stock exchange)" },
   { fr: "cargaison", en: "cargo" },
   { fr: "engrais", en: "fertilizer" },
-  // Day 30
   { fr: "dédommagements", en: "compensation" },
   { fr: "déverser", en: "to spill out, dump" },
   { fr: "composants", en: "components" },
   { fr: "entregent", en: "people skills, savvy" },
   { fr: "saumure", en: "brine" },
-  // Day 31
+  // Day 16
   { fr: "sangle", en: "strap" },
   { fr: "bourgeon", en: "bud" },
   { fr: "s'embuer", en: "to mist up (eyes: tear up)" },
   { fr: "tome", en: "volume (of a book)" },
   { fr: "dédain", en: "disdain" },
-  // Day 32
   { fr: "dérisoire", en: "paltry" },
   { fr: "interloqué", en: "taken aback" },
   { fr: "agacer", en: "to annoy" },
   { fr: "vantard", en: "boastful, braggart" },
   { fr: "emprise", en: "hold, control" },
-  // Day 33
+  // Day 17
   { fr: "maillon", en: "link (in a chain)" },
   { fr: "onglet", en: "tab" },
   { fr: "haut débit", en: "high-speed, broadband" },
   { fr: "gaine", en: "sheath, sleeve" },
   { fr: "charrue", en: "plow" },
-  // Day 34
   { fr: "dispositif", en: "device, system" },
   { fr: "mettre au pas", en: "to bring into line" },
   { fr: "se jauger", en: "to size each other up" },
   { fr: "sillage", en: "wake (of a boat)" },
   { fr: "goulet", en: "bottleneck, narrows" },
-  // Day 35
+  // Day 18
   { fr: "huissier", en: "bailiff" },
   { fr: "meule", en: "millstone; wheel (of cheese)" },
   { fr: "à sa guise", en: "as one pleases" },
   { fr: "en buisson", en: "bushy, clustered" },
   { fr: "tourner en dérision", en: "to ridicule" },
-  // Day 36
   { fr: "éventail", en: "range, variety; fan" },
   { fr: "ahurissant", en: "astounding" },
   { fr: "éventré", en: "gutted, ripped open" },
   { fr: "redouter", en: "to dread" },
   { fr: "fusée", en: "rocket" },
-  // Day 37
+  // Day 19
   { fr: "essaim", en: "swarm" },
   { fr: "se muer", en: "to transform (into)" },
   { fr: "escroc", en: "swindler, crook" },
   { fr: "abroger", en: "to repeal" },
   { fr: "courbatures", en: "body aches" },
-  // Day 38
   { fr: "supplice", en: "torment" },
   { fr: "rattraper", en: "to catch up (with); to make up for" },
   { fr: "larbin", en: "lackey" },
   { fr: "allègrement", en: "cheerfully, blithely" },
   { fr: "joncher", en: "to strew, litter" },
-  // Day 39
+  // Day 20
   { fr: "tenue de livres", en: "bookkeeping" },
   { fr: "déjouer", en: "to thwart" },
   { fr: "prix de détail", en: "retail price" },
   { fr: "étau", en: "vise" },
   { fr: "endiguer", en: "to contain, curb" },
-  // Day 40
   { fr: "rogner", en: "to trim, cut back" },
   { fr: "s'y connaître", en: "to be an expert (in it)" },
   { fr: "polémique", en: "controversy" },
   { fr: "fustiger", en: "to castigate, criticize" },
   { fr: "piocher", en: "to draw from, dip into" },
-  // Day 41
+  // Day 21
   { fr: "saper", en: "to undermine" },
   { fr: "porter atteinte à", en: "to harm, undermine" },
   { fr: "feutre", en: "felt; felt-tip pen" },
   { fr: "cagoule", en: "balaclava" },
   { fr: "approbation", en: "approval" },
-  // Day 42
   { fr: "glands", en: "acorns" },
   { fr: "arbitrage", en: "trade-offs, arbitration" },
   { fr: "incurie", en: "negligence" },
   { fr: "faire primer", en: "to give precedence to" },
   { fr: "dès lors que", en: "since, as soon as" },
-  // Day 43
+  // Day 22
   { fr: "débouché", en: "outlet, opening (job/market)" },
   { fr: "moelle", en: "marrow" },
   { fr: "fléau", en: "scourge, plague" },
   { fr: "réveillon", en: "Christmas Eve / New Year's Eve dinner" },
   { fr: "talonner", en: "to follow closely" },
-  // Day 44
   { fr: "affubler", en: "to dress (someone) up ridiculously" },
   { fr: "parsemer", en: "to sprinkle, scatter" },
   { fr: "jalons", en: "milestones" },
   { fr: "délabrement", en: "dilapidation" },
   { fr: "ras-le-bol", en: "being fed up" },
-  // Day 45
+  // Day 23
   { fr: "bouclier", en: "shield" },
   { fr: "facultatif", en: "optional" },
   { fr: "jucher", en: "to perch" },
   { fr: "tirer un trait", en: "to draw a line (under), move on" },
   { fr: "en lice", en: "in the running" },
-  // Day 46
   { fr: "voyous", en: "thugs" },
   { fr: "rebord", en: "ledge, edge" },
   { fr: "entrouvert", en: "half-open, ajar" },
   { fr: "passibles de", en: "liable to" },
   { fr: "recrudescence", en: "resurgence" },
-  // Day 47
+  // Day 24
   { fr: "déboires", en: "setbacks" },
   { fr: "moissons", en: "harvests" },
   { fr: "se faire reprendre", en: "to get corrected" },
   { fr: "s'appauvrir", en: "to get poorer" },
   { fr: "signet", en: "bookmark" },
-  // Day 48
   { fr: "la tombée", en: "nightfall (la tombée de la nuit)" },
   { fr: "récapitulatif", en: "summary, recap" },
   { fr: "au demeurant", en: "moreover, after all" },
   { fr: "redevable", en: "indebted, obliged" },
   { fr: "pince", en: "pliers, clip, claw" },
-  // Day 49
+  // Day 25
   { fr: "amoncelé", en: "piled up" },
   { fr: "se méprendre", en: "to be mistaken" },
   { fr: "dégivrer", en: "to de-ice" },
   { fr: "générique", en: "credits, theme song (TV/film)" },
   { fr: "goudronné", en: "tarred, paved" },
-  // Day 50
   { fr: "hirondelle", en: "swallow (bird)" },
   { fr: "lame de fond", en: "groundswell" },
   { fr: "clivage", en: "divide, rift" },
   { fr: "abattre sa carte", en: "to play one's card" },
   { fr: "ragots", en: "gossip" },
-  // Day 51
+  // Day 26
   { fr: "s'écharper", en: "to tear into each other" },
   { fr: "denrées", en: "foodstuffs, commodities" },
   { fr: "marchander", en: "to bargain, haggle" },
   { fr: "râler", en: "to grumble" },
   { fr: "caloducs", en: "heat pipes" },
-  // Day 52
   { fr: "passer au large", en: "to steer well clear (of)" },
   { fr: "faire un tabac", en: "to be a huge hit" },
   { fr: "s'engouffrer", en: "to rush into" },
   { fr: "une manne", en: "a windfall, godsend" },
   { fr: "pèlerins", en: "pilgrims" },
-  // Day 53
+  // Day 27
   { fr: "colporter", en: "to peddle, spread (rumours)" },
   { fr: "vicier", en: "to taint, invalidate" },
   { fr: "avènement", en: "advent, coming" },
   { fr: "corvée", en: "chore" },
   { fr: "rembourrer", en: "to stuff, pad" },
-  // Day 54
   { fr: "en sus", en: "in addition" },
   { fr: "se faire le relais de", en: "to act as a conduit for" },
   { fr: "creuser le filon", en: "to mine the vein" },
   { fr: "greffes", en: "grafts, transplants" },
   { fr: "assorti", en: "matching; accompanied (by)" },
-  // Day 55
+  // Day 28
   { fr: "polyvalent", en: "versatile" },
   { fr: "tige", en: "stem" },
   { fr: "percée", en: "breakthrough" },
   { fr: "marguerite", en: "daisy" },
   { fr: "de travers", en: "crooked, askew" },
-  // Day 56
   { fr: "asséner", en: "to strike, deliver (a blow)" },
   { fr: "aller à rebours", en: "to go against the grain" },
   { fr: "insoumis", en: "rebellious, unsubmissive" },
   { fr: "ébauche", en: "draft, sketch" },
   { fr: "mettre en regard", en: "to compare, juxtapose" },
-  // Day 57
+  // Day 29
   { fr: "couver", en: "to be coming down with (an illness)" },
   { fr: "douillet", en: "cozy" },
   { fr: "périmé", en: "expired" },

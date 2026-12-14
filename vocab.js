@@ -4,7 +4,7 @@ const { default: WORDS, START_DATE } = await import(`./words.js?v=${V}`);
 const { firebaseConfig } = await import(`./firebase-config.js?v=${V}`);
 
 // ---------- config ----------
-const PER_DAY = 5;
+const PER_DAY = 10;
 const PREVIEW = new URLSearchParams(location.search).has("preview"); // ?preview unlocks every day
 const GAMES = [
   { id: "pendu", name: "Le Pendu", ic: "🪢", how: "Hangman: guess the French word letter by letter. 6 mistakes allowed per word." },
@@ -35,8 +35,8 @@ const store = {
   set(k, v) { try { localStorage.setItem("mj_" + k, JSON.stringify(v)); } catch {} },
 };
 let name = store.get("name", "");
-const results = () => store.get("res_" + norm(name), {});
-const saveResult = (i, arr) => { const r = results(); r[i] = arr; store.set("res_" + norm(name), r); };
+const results = () => store.get("res10_" + norm(name), {});
+const saveResult = (i, arr) => { const r = results(); r[i] = arr; store.set("res10_" + norm(name), r); };
 
 const app = document.getElementById("app");
 const h = (html) => { app.innerHTML = html; window.scrollTo(0, 0); };
@@ -69,7 +69,7 @@ function header() {
 function setup() {
   keyHandler = null;
   h(`<div class="card"><h2>Bienvenue ! 🥐</h2>
-    <p class="muted">5 mots par jour, un jeu différent chaque jour.<br>5 words a day, a different game every day.</p>
+    <p class="muted">10 mots par jour, un jeu différent chaque jour.<br>10 words a day, a different game every day.</p>
     <label for="nm">Votre prénom</label><input id="nm" type="text" maxlength="20" value="${esc(name)}">
     <button class="btn" id="go">C'est parti</button></div>`);
   const nm = document.getElementById("nm"); nm.focus();

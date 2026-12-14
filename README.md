@@ -1,9 +1,9 @@
 # 🥐 Le Mot du Jour
 
-A daily French vocabulary game for two: **5 words a day, with a different game each day.**
+A daily French vocabulary game for two: **10 words a day, with a different game each day.**
 
 ```
- words.js ──► 5 words/day ──► game rotates:  🪢 Pendu → 🟥 Motus → ✍️ Traduction → 🕳️ Sans Voyelles → …
+ words.js ──► 10 words/day ──► game rotates:  🪢 Pendu → 🟥 Motus → ✍️ Traduction → 🕳️ Sans Voyelles → …
 ```
 
 | Game | How it works |
@@ -38,7 +38,7 @@ To test, add `?preview` to the URL. This unlocks every day.
        match /vocab/{id} {
          allow read: if true;
          allow create: if request.resource.data.score is int
-                       && request.resource.data.score >= 0 && request.resource.data.score <= 5;
+                       && request.resource.data.score >= 0 && request.resource.data.score <= 10;
          allow update, delete: if false;   // one try per day
        }
        match /scores/{id} {   // Christmas app
