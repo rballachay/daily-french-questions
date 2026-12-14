@@ -1,5 +1,7 @@
-import WORDS, { START_DATE } from "./words.js";
-import { firebaseConfig } from "./firebase-config.js";
+// always load the newest word list / config (no stale browser cache)
+const V = new URL(import.meta.url).searchParams.get("v") || Date.now();
+const { default: WORDS, START_DATE } = await import(`./words.js?v=${V}`);
+const { firebaseConfig } = await import(`./firebase-config.js?v=${V}`);
 
 // ---------- config ----------
 const PER_DAY = 5;
