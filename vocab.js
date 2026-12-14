@@ -132,7 +132,7 @@ function play(i) {
 const HANG = ["<circle cx='70' cy='32' r='10'/>", "<line x1='70' y1='42' x2='70' y2='72'/>", "<line x1='70' y1='50' x2='56' y2='62'/>",
   "<line x1='70' y1='50' x2='84' y2='62'/>", "<line x1='70' y1='72' x2='58' y2='92'/>", "<line x1='70' y1='72' x2='82' y2='92'/>"];
 function pendu(w, shell, done) {
-  const { art, base } = split(w.fr);
+  const { art } = split(w.fr), base = split(w.fr).base.replace(/œ/g, "oe").replace(/æ/g, "ae");
   const guessed = new Set(); let miss = 0, over = false;
   const letters = new Set([...base].filter(isLetter).map((c) => norm(c)));
   const draw = () => {
