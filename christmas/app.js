@@ -94,7 +94,7 @@ function setup() {
     const nm = document.getElementById("nm");
     const go = () => { const name = nm.value.trim(); if (!name) return nm.focus(); profile = { name, lang }; store.set("profile", profile); renderHeader(); home(); };
     document.getElementById("go").onclick = go;
-    nm.onkeydown = (e) => e.key === "Enter" && go();
+    nm.onkeydown = (e) => { if (e.key === "Enter") go(); };
   };
   draw();
 }
@@ -175,7 +175,7 @@ function play(day) {
         const accepted = q.type === "scramble" ? [q.answer] : q.answers;
         after(accepted.some((a) => norm(a) === norm(inp.value)), accepted[0]);
       };
-      sub.onclick = submit; inp.onkeydown = (e) => e.key === "Enter" && submit();
+      sub.onclick = submit; inp.onkeydown = (e) => { if (e.key === "Enter") submit(); };
     }
   };
   step(0);

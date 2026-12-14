@@ -74,7 +74,7 @@ function setup() {
     <button class="btn" id="go">C'est parti</button></div>`);
   const nm = document.getElementById("nm"); nm.focus();
   const go = () => { if (!nm.value.trim()) return; name = nm.value.trim(); store.set("name", name); header(); home(); };
-  document.getElementById("go").onclick = go; nm.onkeydown = (e) => e.key === "Enter" && go();
+  document.getElementById("go").onclick = go; nm.onkeydown = (e) => { if (e.key === "Enter") go(); };
 }
 
 // ---------- home ----------
@@ -124,7 +124,7 @@ function play(i) {
       const w = words[k];
       document.getElementById("fb").innerHTML = `<div class="feedback ${ok ? "ok" : "bad"}">${ok ? "Bravo ! 🎉" : "Dommage…"}<span class="word">${esc(w.fr)}</span></div>
         <button class="btn" id="nx">${k === words.length - 1 ? "Voir le score" : "Suivant →"}</button>`;
-      const nx = document.getElementById("nx"); nx.focus();
+      const nx = document.getElementById("nx");
       nx.onclick = () => next(k + 1);
       setTimeout(() => (keyHandler = (e) => e.key === "Enter" && next(k + 1)), 50);
     };
@@ -197,7 +197,7 @@ function motus(w, shell, done) {
       const won = g === target;
       if (won || rows.length >= 6) { over = true; draw(); done(won); } else draw();
     };
-    document.getElementById("ok").onclick = submit; inp.onkeydown = (e) => e.key === "Enter" && submit();
+    document.getElementById("ok").onclick = submit; inp.onkeydown = (e) => { if (e.key === "Enter") submit(); };
   };
   draw();
 }
@@ -210,7 +210,7 @@ function typed(w, shell, done, id) {
     <button class="btn" id="ok">Valider</button>`);
   const inp = document.getElementById("in"), ok = document.getElementById("ok"); inp.focus();
   const submit = () => { if (!inp.value.trim()) return; inp.disabled = true; ok.remove(); done(matches(inp.value, w.fr)); };
-  ok.onclick = submit; inp.onkeydown = (e) => e.key === "Enter" && submit();
+  ok.onclick = submit; inp.onkeydown = (e) => { if (e.key === "Enter") submit(); };
 }
 
 // ---------- summary ----------
